@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "projects_tango_qa" {
-  source = "git::https://github.com/geral-qempire/terraform-projects.git?ref=projects/tango/qa/v1.0.0"
+  source = "git::https://github.com/geral-qempire/terraform-projects.git?ref=projects/tango/qa/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -66,6 +66,15 @@ No resources.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2025-12-04)
+
+- :twisted_rightwards_arrows:**[PR #15](https://github.com/geral-qempire/terraform-projects/pull/15)** - Dev
+- Delete qa env
+- Add QA
+- Update tango dev & qa
+- Update tango dev & qa
+- Update projects
 
 ## `v1.0.0` (2025-12-04)
 
