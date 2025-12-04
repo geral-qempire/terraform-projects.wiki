@@ -9,8 +9,6 @@ providing an overview of their functionality and the latest versions.
 | -- | -- |
 | [projects/mambo/dev](/geral-qempire/terraform-projects/wiki/projects∕mambo∕dev) | v1.0.0 |
 | [projects/mambo/qa](/geral-qempire/terraform-projects/wiki/projects∕mambo∕qa) | v1.0.0 |
-| [projects/tango/dev](/geral-qempire/terraform-projects/wiki/projects∕tango∕dev) | v1.0.2 |
-| [projects/tango/qa](/geral-qempire/terraform-projects/wiki/projects∕tango∕qa) | v1.0.1 |
 
 ## How to Use
 
