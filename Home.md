@@ -8,6 +8,7 @@ providing an overview of their functionality and the latest versions.
 | Module Name | Latest Version |
 | -- | -- |
 | [projects/tango/dev](/geral-qempire/terraform-projects/wiki/projects∕tango∕dev) | v1.0.1 |
+| [projects/tango/qa](/geral-qempire/terraform-projects/wiki/projects∕tango∕qa) | v1.0.0 |
 
 ## How to Use
 
