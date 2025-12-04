@@ -19,6 +19,20 @@
   </li>
   <li>
     <details>
+      <summary><a href="/geral-qempire/terraform-projects/wiki/projects∕mambo∕qa"><b>projects/mambo/qa</b></a></summary>
+      <ul>
+        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕mambo∕qa#usage">Usage</a></li>
+        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕mambo∕qa#attributes">Attributes</a></li>
+        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕mambo∕qa#changelog">Changelog</a>
+          <ul>
+               <li><a href="/geral-qempire/terraform-projects/wiki/projects∕mambo∕qa#v100-2025-12-04">v1.0.0 (2025-12-04)</a></li>
+          </ul>
+        </li>
+      </ul>
+    </details>
+  </li>
+  <li>
+    <details>
       <summary><a href="/geral-qempire/terraform-projects/wiki/projects∕tango∕dev"><b>projects/tango/dev</b></a></summary>
       <ul>
         <li><a href="/geral-qempire/terraform-projects/wiki/projects∕tango∕dev#usage">Usage</a></li>
