@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "projects_example_project_dev" {
-  source = "git::https://github.com/geral-qempire/terraform-projects.git?ref=projects/example_project/dev/v1.0.0"
+  source = "git::https://github.com/geral-qempire/terraform-projects.git?ref=projects/example_project/dev/v1.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -69,6 +69,12 @@ No resources.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.0` (2025-12-09)
+
+- :twisted_rightwards_arrows:**[PR #43](https://github.com/geral-qempire/terraform-projects/pull/43)** - Release/example project/qa/v1.0.0
+- Update terraform.tfvars
+- Merge pull request #36 from geral-qempire/feature/example_project/dev/test-cicd<br><br>Update terraform.tfvars
 
 ## `v1.0.0` (2025-12-09)
 
