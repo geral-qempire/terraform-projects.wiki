@@ -7,7 +7,7 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-
+| [projects/example_project/dev](/geral-qempire/terraform-projects/wiki/projects∕example_project∕dev) | v1.0.0 |
 
 ## How to Use
 
