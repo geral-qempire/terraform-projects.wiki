@@ -3,8 +3,8 @@
 To use this module in your Terraform, refer to the below module example:
 
 ```hcl
-module "projects_mamba_dev" {
-  source = "git::https://github.com/geral-qempire/terraform-projects.git?ref=projects/mamba/dev/v1.0.0"
+module "projects_mamba_qa" {
+  source = "git::https://github.com/geral-qempire/terraform-projects.git?ref=projects/mamba/qa/v1.0.0"
 
   # See inputs below for additional required parameters
 }
@@ -72,6 +72,6 @@ No resources.
 
 ## `v1.0.0` (2025-12-10)
 
-- :twisted_rightwards_arrows:**[PR #61](https://github.com/geral-qempire/terraform-projects/pull/61)** - Release/example/dev/first deployment
-- feat(mamba): Add mamba dev project
-- chore(mamba): Update dev files
+- :twisted_rightwards_arrows:**[PR #64](https://github.com/geral-qempire/terraform-projects/pull/64)** - Release/example/dev/first deployment
+- feat(mamba): Add qa environment
+- chore(mamba): update .tfvars
