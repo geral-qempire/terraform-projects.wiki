@@ -7,7 +7,7 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [projects/mamba/qa](/geral-qempire/terraform-projects/wiki/projects∕mamba∕qa) | v1.0.0 |
+
 
 ## How to Use
 
