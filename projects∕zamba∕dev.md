@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "projects_zamba_dev" {
-  source = "git::https://github.com/geral-qempire/terraform-projects.git?ref=projects/zamba/dev/v1.0.0"
+  source = "git::https://github.com/geral-qempire/terraform-projects.git?ref=projects/zamba/dev/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -69,6 +69,10 @@ No resources.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2025-12-11)
+
+- :twisted_rightwards_arrows:**[PR #75](https://github.com/geral-qempire/terraform-projects/pull/75)** - Update terraform.tfvars
 
 ## `v1.0.0` (2025-12-10)
 
