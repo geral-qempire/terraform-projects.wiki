@@ -25,6 +25,7 @@
         <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕prd#attributes">Attributes</a></li>
         <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕prd#changelog">Changelog</a>
           <ul>
+               <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕prd#v101-2025-12-11">v1.0.1 (2025-12-11)</a></li>
                <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕prd#v100-2025-12-10">v1.0.0 (2025-12-10)</a></li>
           </ul>
         </li>
