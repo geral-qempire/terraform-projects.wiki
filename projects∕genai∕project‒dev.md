@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "projects_genai_project_dev" {
-  source = "git::https://github.com/geral-qempire/terraform-projects.git?ref=projects/genai/project-dev/v1.0.0"
+  source = "git::https://github.com/geral-qempire/terraform-projects.git?ref=projects/genai/project-dev/v1.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -27,7 +27,9 @@ No providers.
 
 ## Modules
 
-No modules.
+| Name | Source | Version |
+|------|--------|---------|
+| <a name="module_genai_project"></a> [genai\_project](#module\_genai\_project) | git::https://github.com/geral-qempire/terraform-stacks.git//stacks/genai_project | n/a |
 
 ## Resources
 
@@ -53,11 +55,21 @@ No resources.
 
 ## Outputs
 
-No outputs.
+| Name | Description |
+|------|-------------|
+| <a name="output_project_id"></a> [project\_id](#output\_project\_id) | Resource ID of the AI Project workspace. |
+| <a name="output_project_name"></a> [project\_name](#output\_project\_name) | Name of the AI Project workspace. |
+| <a name="output_project_principal_id"></a> [project\_principal\_id](#output\_project\_principal\_id) | Principal ID of the AI Project managed identity. |
+| <a name="output_resource_group_name"></a> [resource\_group\_name](#output\_resource\_group\_name) | Name of the project resource group. |
 
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.0` (2026-05-12)
+
+- :twisted_rightwards_arrows:**[PR #84](https://github.com/geral-qempire/terraform-projects/pull/84)** - feat: uncomment project-dev and add RBAC group IDs
+- feat: uncomment project-dev deployment<br><br>Co-authored-by: Cursor <cursoragent@cursor.com>
 
 ## `v1.0.0` (2026-05-12)
 

@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "projects_genai_hub_dev" {
-  source = "git::https://github.com/geral-qempire/terraform-projects.git?ref=projects/genai/hub-dev/v1.1.0"
+  source = "git::https://github.com/geral-qempire/terraform-projects.git?ref=projects/genai/hub-dev/v1.2.0"
 
   # See inputs below for additional required parameters
 }
@@ -67,6 +67,11 @@ No resources.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.2.0` (2026-05-12)
+
+- :twisted_rightwards_arrows:**[PR #84](https://github.com/geral-qempire/terraform-projects/pull/84)** - feat: uncomment project-dev and add RBAC group IDs
+- feat: add reader and contributor AD group IDs to hub-dev<br><br>Co-authored-by: Cursor <cursoragent@cursor.com>
 
 ## `v1.1.0` (2026-05-12)
 
