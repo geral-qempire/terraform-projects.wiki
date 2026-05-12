@@ -7,9 +7,8 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [projects/zamba/dev](/geral-qempire/terraform-projects/wiki/projects∕zamba∕dev) | v1.0.3 |
-| [projects/zamba/prd](/geral-qempire/terraform-projects/wiki/projects∕zamba∕prd) | v1.0.1 |
-| [projects/zamba/qa](/geral-qempire/terraform-projects/wiki/projects∕zamba∕qa) | v1.0.1 |
+| [projects/genai/hub-dev](/geral-qempire/terraform-projects/wiki/projects∕genai∕hub‒dev) | v1.0.0 |
+| [projects/genai/project-dev](/geral-qempire/terraform-projects/wiki/projects∕genai∕project‒dev) | v1.0.0 |
 
 ## How to Use
 

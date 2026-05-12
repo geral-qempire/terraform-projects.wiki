@@ -5,16 +5,13 @@
 <ul>
   <li>
     <details>
-      <summary><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕dev"><b>projects/zamba/dev</b></a></summary>
+      <summary><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕hub‒dev"><b>projects/genai/hub-dev</b></a></summary>
       <ul>
-        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕dev#usage">Usage</a></li>
-        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕dev#attributes">Attributes</a></li>
-        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕dev#changelog">Changelog</a>
+        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕hub‒dev#usage">Usage</a></li>
+        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕hub‒dev#attributes">Attributes</a></li>
+        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕hub‒dev#changelog">Changelog</a>
           <ul>
-               <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕dev#v103-2025-12-18">v1.0.3 (2025-12-18)</a></li>
-               <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕dev#v102-2025-12-18">v1.0.2 (2025-12-18)</a></li>
-               <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕dev#v101-2025-12-11">v1.0.1 (2025-12-11)</a></li>
-               <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕dev#v100-2025-12-10">v1.0.0 (2025-12-10)</a></li>
+               <li><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕hub‒dev#v100-2026-05-12">v1.0.0 (2026-05-12)</a></li>
           </ul>
         </li>
       </ul>
@@ -22,29 +19,13 @@
   </li>
   <li>
     <details>
-      <summary><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕prd"><b>projects/zamba/prd</b></a></summary>
+      <summary><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕project‒dev"><b>projects/genai/project-dev</b></a></summary>
       <ul>
-        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕prd#usage">Usage</a></li>
-        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕prd#attributes">Attributes</a></li>
-        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕prd#changelog">Changelog</a>
+        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕project‒dev#usage">Usage</a></li>
+        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕project‒dev#attributes">Attributes</a></li>
+        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕project‒dev#changelog">Changelog</a>
           <ul>
-               <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕prd#v101-2025-12-11">v1.0.1 (2025-12-11)</a></li>
-               <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕prd#v100-2025-12-10">v1.0.0 (2025-12-10)</a></li>
-          </ul>
-        </li>
-      </ul>
-    </details>
-  </li>
-  <li>
-    <details>
-      <summary><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕qa"><b>projects/zamba/qa</b></a></summary>
-      <ul>
-        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕qa#usage">Usage</a></li>
-        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕qa#attributes">Attributes</a></li>
-        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕qa#changelog">Changelog</a>
-          <ul>
-               <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕qa#v101-2025-12-18">v1.0.1 (2025-12-18)</a></li>
-               <li><a href="/geral-qempire/terraform-projects/wiki/projects∕zamba∕qa#v100-2025-12-10">v1.0.0 (2025-12-10)</a></li>
+               <li><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕project‒dev#v100-2026-05-12">v1.0.0 (2026-05-12)</a></li>
           </ul>
         </li>
       </ul>
