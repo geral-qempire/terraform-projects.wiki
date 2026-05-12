@@ -11,6 +11,7 @@
         <li><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕hub‒dev#attributes">Attributes</a></li>
         <li><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕hub‒dev#changelog">Changelog</a>
           <ul>
+               <li><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕hub‒dev#v110-2026-05-12">v1.1.0 (2026-05-12)</a></li>
                <li><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕hub‒dev#v100-2026-05-12">v1.0.0 (2026-05-12)</a></li>
           </ul>
         </li>

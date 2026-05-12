@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "projects_genai_hub_dev" {
-  source = "git::https://github.com/geral-qempire/terraform-projects.git?ref=projects/genai/hub-dev/v1.0.0"
+  source = "git::https://github.com/geral-qempire/terraform-projects.git?ref=projects/genai/hub-dev/v1.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -45,10 +45,12 @@ No resources.
 | <a name="input_project_name"></a> [project\_name](#input\_project\_name) | Short project identifier used in resource names. | `string` | n/a | yes |
 | <a name="input_subscription_id"></a> [subscription\_id](#input\_subscription\_id) | Azure subscription ID for the deployment. | `string` | n/a | yes |
 | <a name="input_tier"></a> [tier](#input\_tier) | Infrastructure tier (poc\_dev, prod, prod\_critical). | `string` | n/a | yes |
+| <a name="input_contributor_group_ids"></a> [contributor\_group\_ids](#input\_contributor\_group\_ids) | Azure AD group object IDs to grant Contributor access across all hub resources. | `list(string)` | `[]` | no |
 | <a name="input_enable_ai_search"></a> [enable\_ai\_search](#input\_enable\_ai\_search) | Deploy an AI Search service. | `bool` | `false` | no |
 | <a name="input_enable_sql_database"></a> [enable\_sql\_database](#input\_enable\_sql\_database) | Deploy a SQL database. | `bool` | `false` | no |
 | <a name="input_enable_storage_datalake"></a> [enable\_storage\_datalake](#input\_enable\_storage\_datalake) | Deploy an HNS-enabled (Data Lake Gen2) storage account. | `bool` | `false` | no |
 | <a name="input_outbound_fqdn_rules"></a> [outbound\_fqdn\_rules](#input\_outbound\_fqdn\_rules) | Custom FQDNs for managed network firewall. | `list(string)` | `[]` | no |
+| <a name="input_reader_group_ids"></a> [reader\_group\_ids](#input\_reader\_group\_ids) | Azure AD group object IDs to grant Reader access across all hub resources. | `list(string)` | `[]` | no |
 | <a name="input_sql_azuread_administrator"></a> [sql\_azuread\_administrator](#input\_sql\_azuread\_administrator) | Azure AD administrator for the SQL server. | <pre>object({<br/>    login_username              = string<br/>    object_id                   = string<br/>    azuread_authentication_only = optional(bool, true)<br/>  })</pre> | `null` | no |
 | <a name="input_tags"></a> [tags](#input\_tags) | Additional tags to apply to all resources. | `map(string)` | `{}` | no |
 
@@ -65,6 +67,11 @@ No resources.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.0` (2026-05-12)
+
+- :twisted_rightwards_arrows:**[PR #83](https://github.com/geral-qempire/terraform-projects/pull/83)** - feat: GenAI hub-dev deployment with RBAC profiles
+- feat: pass reader_group_ids and contributor_group_ids to hub stack<br><br>Co-authored-by: Cursor <cursoragent@cursor.com>
 
 ## `v1.0.0` (2026-05-12)
 
