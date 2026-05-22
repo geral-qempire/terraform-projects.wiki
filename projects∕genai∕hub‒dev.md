@@ -45,14 +45,22 @@ No resources.
 | <a name="input_project_name"></a> [project\_name](#input\_project\_name) | Short project identifier used in resource names. | `string` | n/a | yes |
 | <a name="input_subscription_id"></a> [subscription\_id](#input\_subscription\_id) | Azure subscription ID for the deployment. | `string` | n/a | yes |
 | <a name="input_tier"></a> [tier](#input\_tier) | Infrastructure tier (poc\_dev, prod, prod\_critical). | `string` | n/a | yes |
+| <a name="input_ai_services_name"></a> [ai\_services\_name](#input\_ai\_services\_name) | Name override for the AI Services account. If empty, auto-generated. | `string` | `""` | no |
 | <a name="input_contributor_group_ids"></a> [contributor\_group\_ids](#input\_contributor\_group\_ids) | Azure AD group object IDs to grant Contributor access across all hub resources. | `list(string)` | `[]` | no |
 | <a name="input_enable_ai_search"></a> [enable\_ai\_search](#input\_enable\_ai\_search) | Deploy an AI Search service. | `bool` | `false` | no |
 | <a name="input_enable_sql_database"></a> [enable\_sql\_database](#input\_enable\_sql\_database) | Deploy a SQL database. | `bool` | `false` | no |
 | <a name="input_enable_storage_datalake"></a> [enable\_storage\_datalake](#input\_enable\_storage\_datalake) | Deploy an HNS-enabled (Data Lake Gen2) storage account. | `bool` | `false` | no |
 | <a name="input_outbound_fqdn_rules"></a> [outbound\_fqdn\_rules](#input\_outbound\_fqdn\_rules) | Custom FQDNs for managed network firewall. | `list(string)` | `[]` | no |
+| <a name="input_private_dns_zone_ids"></a> [private\_dns\_zone\_ids](#input\_private\_dns\_zone\_ids) | Map of subresource type to existing Private DNS Zone ID. | `map(string)` | `{}` | no |
 | <a name="input_reader_group_ids"></a> [reader\_group\_ids](#input\_reader\_group\_ids) | Azure AD group object IDs to grant Reader access across all hub resources. | `list(string)` | `[]` | no |
 | <a name="input_sql_azuread_administrator"></a> [sql\_azuread\_administrator](#input\_sql\_azuread\_administrator) | Azure AD administrator for the SQL server. | <pre>object({<br/>    login_username              = string<br/>    object_id                   = string<br/>    azuread_authentication_only = optional(bool, true)<br/>  })</pre> | `null` | no |
+| <a name="input_storage_datalake_pe_subresources"></a> [storage\_datalake\_pe\_subresources](#input\_storage\_datalake\_pe\_subresources) | PE sub-resources for the Data Lake storage account. | `list(string)` | <pre>[<br/>  "blob",<br/>  "dfs"<br/>]</pre> | no |
+| <a name="input_storage_pe_subresources"></a> [storage\_pe\_subresources](#input\_storage\_pe\_subresources) | PE sub-resources for the main storage account. | `list(string)` | <pre>[<br/>  "blob"<br/>]</pre> | no |
+| <a name="input_subnet_address_prefixes"></a> [subnet\_address\_prefixes](#input\_subnet\_address\_prefixes) | Address prefixes for auto-created PE subnet. | `list(string)` | <pre>[<br/>  "10.0.1.0/24"<br/>]</pre> | no |
+| <a name="input_subnet_id"></a> [subnet\_id](#input\_subnet\_id) | Existing subnet ID for private endpoints. If null, a new subnet is created. | `string` | `null` | no |
 | <a name="input_tags"></a> [tags](#input\_tags) | Additional tags to apply to all resources. | `map(string)` | `{}` | no |
+| <a name="input_vnet_address_space"></a> [vnet\_address\_space](#input\_vnet\_address\_space) | Address space for auto-created VNet. | `list(string)` | <pre>[<br/>  "10.0.0.0/16"<br/>]</pre> | no |
+| <a name="input_vnet_id"></a> [vnet\_id](#input\_vnet\_id) | Existing VNet ID. If null, a new VNet is created when network\_security != public. | `string` | `null` | no |
 
 ## Outputs
 

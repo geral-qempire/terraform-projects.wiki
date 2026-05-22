@@ -7,6 +7,7 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
+| [projects/genai/foundry-dev](/geral-qempire/terraform-projects/wiki/projects∕genai∕foundry‒dev) | v1.0.0 |
 | [projects/genai/hub-dev](/geral-qempire/terraform-projects/wiki/projects∕genai∕hub‒dev) | v1.2.0 |
 | [projects/genai/project-dev](/geral-qempire/terraform-projects/wiki/projects∕genai∕project‒dev) | v1.1.0 |
 

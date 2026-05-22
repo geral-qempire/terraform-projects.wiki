@@ -5,6 +5,20 @@
 <ul>
   <li>
     <details>
+      <summary><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕foundry‒dev"><b>projects/genai/foundry-dev</b></a></summary>
+      <ul>
+        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕foundry‒dev#usage">Usage</a></li>
+        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕foundry‒dev#attributes">Attributes</a></li>
+        <li><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕foundry‒dev#changelog">Changelog</a>
+          <ul>
+               <li><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕foundry‒dev#v100-2026-05-22">v1.0.0 (2026-05-22)</a></li>
+          </ul>
+        </li>
+      </ul>
+    </details>
+  </li>
+  <li>
+    <details>
       <summary><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕hub‒dev"><b>projects/genai/hub-dev</b></a></summary>
       <ul>
         <li><a href="/geral-qempire/terraform-projects/wiki/projects∕genai∕hub‒dev#usage">Usage</a></li>
